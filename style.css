@@ -1,0 +1,60 @@
+.team-name {
+background-color: black;
+border: 1px solid white;
+color: white;
+text-align: center;
+}
+.score {
+background-color: black;
+border: 1px solid white;
+color: white;
+text-align: center;
+align-items: center;
+display: flex;
+justify-content: center;
+height: 100px;
+width: 100%;
+font-size: 60px;
+}
+.time {
+background-color: white;
+border: 1px solid black;
+text-align: center;
+width: 70px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+body {
+background-color: greenyellow;
+background-image: url('download');
+background-size: cover;
+}
+.scorediv {
+padding: 5px;
+width: 100px;
+}
+.timediv {
+padding: 5px;
+width: 80px;
+}
+.maindiv {
+display: flex;
+justify-content: center;
+padding: 20px;
+align-items: center;
+margin-top: 150px;
+}
+.second-div {
+background-color: gray;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.h2{
+display: flex;
+justify-content: center;
+align-items: center;
+border: 1px solid black;
+background-color: black;
+}
